@@ -1,0 +1,74 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: rgb(11, 11, 51);
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    min-height: 100vh;
+}
+
+.card{
+    background-color: #f0f0f0;
+    width:90%;
+    max-width:400px;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align:center;
+}
+
+h2{
+    color:cornflowerblue;
+    margin-bottom: 20px;
+}
+
+img{
+    width:100px;
+    height:100px;
+    border-radius: 50%;
+    border: 2px solid blue;
+    margin-bottom:20px;
+    object-fit: cover;
+}
+
+.job-title{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.bio{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.social-links{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.social-links a{
+    text-decoration: none;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding:10px 20px;
+    border-radius: 50px;
+    font-size:20px;
+    font-weight: bold;
+    transition:0.3s;
+}
+
+.social-links a:hover{
+    background-color:#1d4ed8;
+    transform: translateY(-4px);
+}
